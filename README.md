@@ -40,8 +40,5 @@ Não contém dados sensíveis da empresa e nem informações confidenciais. Toda
 - Seção “Churrasco no Ponto” com destaques
 - Footer com informações de contato e botões clicáveis
 ---
-## Layout
-O layout foi baseado no material oficial fornecido pela **Swift**, adaptado para web responsiva.
----
 ## Autores
 Projeto desenvolvido por alunos do **Challenge FIAP** — GRUPO 77.
