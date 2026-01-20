@@ -1,6 +1,10 @@
 # Swift — Projeto Front-End
 Este é um projeto front-end desenvolvido como parte do **Challenge FIAP** para a **Swift**, aplicando conhecimentos em classe para trazer soluções reais e práticas de redução de atrito na jornada de compras online.
+
 ---
+obs: É um projeto acadêmico e sem fins lucrativos. Com permissão da empresa para usarmos logo e cores afim de deixar o mais real possivel a visualização final para o cliente.
+Não contém dados sensíveis da empresa e nem informações confidenciais. Todas as informações são públicas e até mesmo retiradas do site da empresa.
+
 ## Tecnologias utilizadas
 - HTML5
 - CSS3 (com tokens de design)
